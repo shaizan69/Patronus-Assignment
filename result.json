@@ -1,0 +1,151 @@
+[
+  {
+    "query": "What is the total number of jobs reported, and where exactly is this stated?",
+    "timestamp": "2026-03-06T05:53:33.424480",
+    "answer": "The total number of jobs reported is **7,351**.\n\nThis figure is stated in multiple locations:\n*   On **Page 19**, under the \"NUMBER OF FIRMS EMPLOYMENT\" table, it is listed as \"Total: 7,351\".\n*   On **Page 20**, in the table for \"Ireland\", it is listed as \"7,351\" under \"NUMBER OF SECTOR EMPLOYEES\".\n*   On **Page 27**, in the \"GVA EMPLOYMENT\" table, it is listed as \"7,351 (current estimate)\" for the year 2021.",
+    "citations": [
+      {
+        "page": 27,
+        "text": "Table Headers: GVA EMPLOYMENT |  | \nRow 1: 2021 | €1,075,523,670 (current estimate) | 7,351 (current estimate)\nRow 2: 2022 | €1,183,076,038 (projection) | 8,086 (projection)\nRow 3: 2023 | €1,301,383,6...",
+        "chunk_type": "table"
+      },
+      {
+        "page": 19,
+        "text": "Table Headers: NUMBER OF FIRMS EMPLOYMENT |  |  |  | \nRow 1:  |  |  |  | \nRow 2: Total: | 489 |  | 7,351 | \nRow 3: Dedication of Service | N | % | N | %\nRow 4: Dedicated Cyber Security Services | 160 ...",
+        "chunk_type": "table"
+      },
+      {
+        "page": 24,
+        "text": "Available at: https://www.4ni.co.uk/northern-ireland-news/269754/microsoft-creates-85-\njobs-in-belfast\n30 Business Insider (2021). ‘Big tech firms pledge more than $31 billion and 250,000 jobs to stre...",
+        "chunk_type": "text"
+      },
+      {
+        "page": 18,
+        "text": "A granular breakdown of employment across Ireland’s\nsub-regions is not provided due to data limitations. US\n0\n1,000\n2,000\n3,000\n4,000\n13%\nIRELAND\nUK\nREST OF EU\nJAPAN\nINDIA\nCANADA\nOTHER\n3%\n196\n3%\n253\n2...",
+        "chunk_type": "text"
+      },
+      {
+        "page": 20,
+        "text": "Table Headers: NO. OF FIRMS\n(PER 100,000 NUMBER OF SECTOR AVERAGE\nREGION NATIONAL EMPLOYEES REVENUE SECTOR GVA SALARY\nPOPULATION) |  |  |  |  | \nRow 1: Ireland | 489 (9.7)12 | 7,351 | €2.1bn | €1.1bn ...",
+        "chunk_type": "table"
+      }
+    ],
+    "execution_time": 11.91274094581604,
+    "reasoning_steps": 5
+  },
+  {
+    "query": "Compare the concentration of 'Pure-Play' cybersecurity firms in the South-West against the National Average.",
+    "timestamp": "2026-03-06T05:54:14.481837",
+    "answer": "Based on the provided context, the Cyber Ireland 2022 Report does not contain information comparing the concentration of 'Pure-Play' cybersecurity firms in the South-West against the National Average.\n\nWhile the report outlines key features of the 489 identified firms, including their \"Dedicated and Diversified Status\" (Page 12), and mentions regional comparisons with Northern Ireland and the UK (Page 21), it does not provide specific data on the regional distribution of 'Pure-Play' firms within Ireland or a national average for this category.",
+    "citations": [
+      {
+        "page": 12,
+        "text": "Table Headers: 222222 CCYYBBEERR IIRREELLAANNDD 22002222 EEDDIITTIIOONN\n03\nProfile of Ireland’s\nCyber Security Sector\n3.1\nINTRODUCTION\nThis section outlines key features of the 489\nidentified firms th...",
+        "chunk_type": "table"
+      },
+      {
+        "page": 21,
+        "text": "Table Headers:  | \nRow 1: COMPARATOR REGION | \nRow 2: Northern Ireland | Key Cluster Regions: Belfast, Derry\nKey Comparisons: The Republic of Ireland is home to nearly 5 times as many\ncyber security f...",
+        "chunk_type": "table"
+      },
+      {
+        "page": 9,
+        "text": "Table Headers:  | \nRow 1: STAGE DESCRIPTION | \nRow 2: Market Analysis | Following the shortlisting of relevant firms providing cyber security\nproducts or services, the team extracted relevant company ...",
+        "chunk_type": "table"
+      }
+    ],
+    "execution_time": 13.048769474029541,
+    "reasoning_steps": 5
+  },
+  {
+    "query": "Based on our 2022 baseline and the stated 2030 job target, what is the required compound annual growth rate (CAGR) to hit that goal?",
+    "timestamp": "2026-03-06T06:02:58.708735",
+    "answer": "Based on the 2022 baseline and the stated 2030 job target, the required Compound Annual Growth Rate (CAGR) to hit that goal is 10%.\n\nHere's the breakdown:\n*   **2022 Baseline Employment:** 8,086 jobs (projection) [Source Page 27]\n*   **2030 Job Target:** 17,333 jobs [Source Page 27]\n*   **Number of Years:** 2030 - 2022 = 8 years\n\nUsing the CAGR formula:\nCAGR = (Ending Value / Beginning Value)^(1 / Number of Years) - 1\nCAGR = (17,333 / 8,086)^(1 / 8) - 1\nCAGR = (2.143581509)^(0.125) - 1\nCAGR = 1.1000 - 1\nCAGR = 0.10 or 10%\n\nThis calculation aligns with the report's explicit statement that \"A simple CAGR of 10% is assumed for employment and GVA forecasting up to 2030\" [Source Page 36], and that \"Applying a 10% annual growth rate to the current estimates suggests that Ireland’s cyber security sector could scale to... support over 17,000 cyber sec\" [Source Page 27]. The table on Page 27 further illustrates these projections, showing 8,086 jobs in 2022 growing to 17,333 jobs by 2030, consistent with a 10% annual growth rate.",
+    "citations": [
+      {
+        "page": 27,
+        "text": "As this is the first baseline report, there is limited data regarding the size and scale of the sector in previous\nyears. However, we estimate that the sector has the potential to grow by a similar pe...",
+        "chunk_type": "text"
+      },
+      {
+        "page": 36,
+        "text": "Where there were gaps in data, estimates have been used on a ‘per employee\nbasis. A simple CAGR of 10% is assumed for employment and GVA forecasting up to 2030.",
+        "chunk_type": "text"
+      },
+      {
+        "page": 28,
+        "text": "Some of the expected avenues to growth include:\n61% of respondents noted a personnel-related issue, such as a lack of candidates in the\nlabour market with the appropriate skill level (41%), competitio...",
+        "chunk_type": "text"
+      },
+      {
+        "page": 37,
+        "text": "‘Big tech firms pledge more than $31 billion and 250,000 jobs to strengthen\ncybersecurity’. Available at: https://www.businessinsider.com/apple-amazon-google-microsoft-ibm-\npledge-31-billion-to-cybers...",
+        "chunk_type": "text"
+      }
+    ],
+    "execution_time": 15.03384804725647,
+    "reasoning_steps": 5,
+    "reasoning_trace": [
+      {
+        "step_type": "planning",
+        "description": "Created execution plan",
+        "input_data": null,
+        "output_data": {
+          "plan": {
+            "steps": [
+              "Use the document_retriever to find the 2022 baseline number of jobs in the Cyber Ireland 2022 Report.",
+              "Use the document_retriever to find the 2030 job target in the Cyber Ireland 2022 Report.",
+              "Calculate the number of years between the 2022 baseline and the 2030 target (2030 - 2022).",
+              "Use the math_calculator to compute the Compound Annual Growth Rate (CAGR) using the formula: ((2030 Job Target / 2022 Baseline Jobs)^(1 / Number of Years)) - 1.",
+              "Use the citation_formatter to cite the source of the 2022 baseline jobs and the 2030 job target from the Cyber Ireland 2022 Report."
+            ],
+            "tools_needed": [
+              "document_retriever",
+              "math_calculator",
+              "citation_formatter"
+            ],
+            "requires_calculation": true,
+            "verification_strategy": "Verify that the 2022 baseline and 2030 job target numbers are correctly extracted from the report and that the CAGR calculation is performed accurately using the correct formula and number of years. Cross-check the final CAGR percentage."
+          }
+        },
+        "timestamp": "2026-03-06T00:32:48.128557"
+      },
+      {
+        "step_type": "retrieval",
+        "description": "Retrieved relevant chunks",
+        "input_data": null,
+        "output_data": {
+          "chunk_count": 5
+        },
+        "timestamp": "2026-03-06T00:32:48.584742"
+      },
+      {
+        "step_type": "tool_usage",
+        "description": "Executed tools",
+        "input_data": null,
+        "output_data": {
+          "tools_used": [
+            "math_calculator"
+          ]
+        },
+        "timestamp": "2026-03-06T00:32:48.584742"
+      },
+      {
+        "step_type": "reasoning",
+        "description": "Generated answer",
+        "input_data": null,
+        "output_data": {
+          "answer_length": 1035
+        },
+        "timestamp": "2026-03-06T00:32:58.685728"
+      },
+      {
+        "step_type": "verification",
+        "description": "Verified answer against sources",
+        "input_data": null,
+        "output_data": {},
+        "timestamp": "2026-03-06T00:32:58.686727"
+      }
+    ]
+  }
+]

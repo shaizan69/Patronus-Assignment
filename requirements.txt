@@ -1,0 +1,31 @@
+# Core Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# PDF Processing
+PyMuPDF==1.23.8
+pdfplumber==0.10.3
+# camelot-py[cv]==0.11.0  # Optional - not currently used, requires additional system dependencies
+
+# Vector Database
+chromadb==0.4.18
+
+# Embeddings
+openai>=1.12.0  # Updated for httpx compatibility
+sentence-transformers>=2.3.0  # Updated for huggingface_hub compatibility
+
+# LLM Providers
+anthropic==0.7.8
+google-generativeai==0.3.2
+
+# Math and Utilities
+numpy==1.26.2
+
+# HTTP Client for Evaluation
+requests==2.31.0
+
+# Logging and Observability
+python-json-logger==2.0.7
+
